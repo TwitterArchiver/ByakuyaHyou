@@ -1,0 +1,350 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1572765868425383936",
+    "conversation_id": "2106975202324406351",
+    "created_at": "2026-10-05T05:10:08.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T06:10:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106975202324406351"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 106,
+          "start": 103,
+          "tag": "男娘"
+        },
+        {
+          "end": 115,
+          "start": 108,
+          "tag": "femboy"
+        },
+        {
+          "end": 119,
+          "start": 116,
+          "tag": "正太"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2039034790481903616",
+          "start": 3,
+          "username": "laoyeshuibuzhao"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "t.co/8IDk26",
+          "end": 139,
+          "start": 120,
+          "url": "https://t.co/8IDk26"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106975202324406351",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 9
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106385895024926881",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @laoyeshuibuzhao: 诶呀呀，被小道士捉住了呢，只要放过我，人家可以任由道士先生摆布的哦～小道士还是小处男吧～嘻嘻～\n❤️哦齁齁齁齁齁～❤️小道士法力好强～要…要被弄成母猪小僵尸惹～🖤 #男娘  #femboy #正太 https://t.co/8IDk26…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2106385863886491648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTtiyHjb0AA5JnU.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2106385863878062082",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTtiyHhbMAIobyt.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2106385863932620800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTtiyHubsAAKVEj.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1572765868425383936",
+        "conversation_id": "2106975202324406351",
+        "created_at": "2026-10-05T05:10:08.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T06:10:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106975202324406351"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 106,
+              "start": 103,
+              "tag": "男娘"
+            },
+            {
+              "end": 115,
+              "start": 108,
+              "tag": "femboy"
+            },
+            {
+              "end": 119,
+              "start": 116,
+              "tag": "正太"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2039034790481903616",
+              "start": 3,
+              "username": "laoyeshuibuzhao"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "t.co/8IDk26",
+              "end": 139,
+              "start": 120,
+              "url": "https://t.co/8IDk26"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106975202324406351",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106385895024926881",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @laoyeshuibuzhao: 诶呀呀，被小道士捉住了呢，只要放过我，人家可以任由道士先生摆布的哦～小道士还是小处男吧～嘻嘻～\n❤️哦齁齁齁齁齁～❤️小道士法力好强～要…要被弄成母猪小僵尸惹～🖤 #男娘  #femboy #正太 https://t.co/8IDk26…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106385863886491648",
+            "3_2106385863878062082",
+            "3_2106385863932620800"
+          ]
+        },
+        "author_id": "2039034790481903616",
+        "conversation_id": "2106385895024926881",
+        "created_at": "2026-10-03T14:08:26.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T15:08:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2106385895024926881"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 85,
+              "start": 82,
+              "tag": "男娘"
+            },
+            {
+              "end": 94,
+              "start": 87,
+              "tag": "femboy"
+            },
+            {
+              "end": 98,
+              "start": 95,
+              "tag": "正太"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8IDk26C72j",
+              "end": 122,
+              "expanded_url": "https://x.com/laoyeshuibuzhao/status/2106385895024926881/photo/1",
+              "media_key": "3_2106385863886491648",
+              "start": 99,
+              "url": "https://t.co/8IDk26C72j"
+            },
+            {
+              "display_url": "pic.x.com/8IDk26C72j",
+              "end": 122,
+              "expanded_url": "https://x.com/laoyeshuibuzhao/status/2106385895024926881/photo/1",
+              "media_key": "3_2106385863878062082",
+              "start": 99,
+              "url": "https://t.co/8IDk26C72j"
+            },
+            {
+              "display_url": "pic.x.com/8IDk26C72j",
+              "end": 122,
+              "expanded_url": "https://x.com/laoyeshuibuzhao/status/2106385895024926881/photo/1",
+              "media_key": "3_2106385863932620800",
+              "start": 99,
+              "url": "https://t.co/8IDk26C72j"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106385895024926881",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106385863886491648"
+          },
+          {
+            "media_key": "3_2106385863878062082"
+          },
+          {
+            "media_key": "3_2106385863932620800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 1450,
+          "like_count": 57,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "诶呀呀，被小道士捉住了呢，只要放过我，人家可以任由道士先生摆布的哦～小道士还是小处男吧～嘻嘻～\n❤️哦齁齁齁齁齁～❤️小道士法力好强～要…要被弄成母猪小僵尸惹～🖤 #男娘  #femboy #正太 https://t.co/8IDk26C72j"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-22T01:53:15.000Z",
+        "description": "心理委员，可扩列\n在自己的能力范围内，一点苦都不要吃，一点难听的话都不要听，不喜欢的人就删掉。\n人生的首要任务是规避苦痛，而非追求幸福，摒弃所有不必要的愧疚感，让自己的感受舒适，是最高准则。\n人不是老了才会死，而是随时都会死，所以在自能力范围内一定要好好爱自己，要把自己的感受放在第一位。\n宝宝@Liora4622",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 147,
+                "username": "Liora4622"
+              }
+            ]
+          }
+        },
+        "id": "1572765868425383936",
+        "is_identity_verified": false,
+        "location": "源石内化宇宙",
+        "most_recent_tweet_id": "2106975202324406351",
+        "name": "普瑞赛斯（心理委员/温柔知心姐姐版本）",
+        "pinned_tweet_id": "1992489815213011358",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1572765868425383936/1779551599",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056832108191252480/CzJJn-qa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1130,
+          "following_count": 1384,
+          "like_count": 1819,
+          "listed_count": 3,
+          "media_count": 127,
+          "tweet_count": 1761
+        },
+        "url": "",
+        "username": "ByakuyaHyou",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-31T17:39:37.000Z",
+        "description": "这里是牢叶！在读大学牲，185/65/巨蟹，坐标长沙，欢迎互fo！喜欢的话还请多多关注转发！评论看到了就会回复的！",
+        "id": "2039034790481903616",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2106385895024926881",
+        "name": "温和儒雅哈基叶",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039034962977128448/A730-noR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 706,
+          "following_count": 130,
+          "like_count": 135,
+          "listed_count": 2,
+          "media_count": 12,
+          "tweet_count": 47
+        },
+        "url": "",
+        "username": "laoyeshuibuzhao",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

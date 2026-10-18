@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1572765868425383936",
+    "conversation_id": "2107140533412114765",
+    "created_at": "2026-10-05T20:34:16.000Z",
+    "display_text_range": [
+      10,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T21:34:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107207769090916497"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1596306732753747969",
+          "start": 0,
+          "username": "chiphicp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107207769090916497",
+    "in_reply_to_user_id": "1596306732753747969",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107140533412114765",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@chiphicp 抱抱你"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1572765868425383936",
+        "conversation_id": "2107140533412114765",
+        "created_at": "2026-10-05T20:34:16.000Z",
+        "display_text_range": [
+          10,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T21:34:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107207769090916497"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1596306732753747969",
+              "start": 0,
+              "username": "chiphicp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107207769090916497",
+        "in_reply_to_user_id": "1596306732753747969",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107140533412114765",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@chiphicp 抱抱你"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1596306732753747969",
+        "conversation_id": "2107140533412114765",
+        "created_at": "2026-10-05T16:07:06.000Z",
+        "display_text_range": [
+          0,
+          120
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T17:07:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107140533412114765"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107140533412114765",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 247,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我是笨蛋。。今天有个女生对我表达兴趣，但是我一点回应都没办法做出来。。只能用喝醉了做借口逃避。。我连自己是什么样的人都没办法理清楚，更不用说对对方的想法了。。我甚至没办法照顾好自己，更何况还需要照顾另一半。。我喝醉了。。我是笨蛋！！可恶！！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-22T01:53:15.000Z",
+        "description": "心理委员，可扩列\n在自己的能力范围内，一点苦都不要吃，一点难听的话都不要听，不喜欢的人就删掉。\n人生的首要任务是规避苦痛，而非追求幸福，摒弃所有不必要的愧疚感，让自己的感受舒适，是最高准则。\n人不是老了才会死，而是随时都会死，所以在自能力范围内一定要好好爱自己，要把自己的感受放在第一位。\n宝宝@Liora4622",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 147,
+                "username": "Liora4622"
+              }
+            ]
+          }
+        },
+        "id": "1572765868425383936",
+        "is_identity_verified": false,
+        "location": "源石内化宇宙",
+        "most_recent_tweet_id": "2107207769090916497",
+        "name": "普瑞赛斯（心理委员/温柔知心姐姐版本）",
+        "pinned_tweet_id": "1992489815213011358",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1572765868425383936/1779551599",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056832108191252480/CzJJn-qa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1130,
+          "following_count": 1382,
+          "like_count": 1819,
+          "listed_count": 3,
+          "media_count": 127,
+          "tweet_count": 1762
+        },
+        "url": "",
+        "username": "ByakuyaHyou",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-26T00:56:06.000Z",
+        "description": "性别武装直升机\n臭打粥的\n出点cos\n找不到对象(哭)",
+        "id": "1596306732753747969",
+        "is_identity_verified": false,
+        "location": "上海",
+        "most_recent_tweet_id": "2107140533412114765",
+        "name": "薯薯",
+        "pinned_tweet_id": "1617695239426412553",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2005342658957541376/vcx6LgaV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1603,
+          "following_count": 797,
+          "like_count": 13178,
+          "listed_count": 7,
+          "media_count": 48,
+          "tweet_count": 367
+        },
+        "url": "",
+        "username": "chiphicp",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
