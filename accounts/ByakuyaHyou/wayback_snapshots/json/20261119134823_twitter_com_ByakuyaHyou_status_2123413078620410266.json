@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1572765868425383936",
+    "conversation_id": "2123320814829514833",
+    "created_at": "2026-11-19T13:48:23.000Z",
+    "display_text_range": [
+      10,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T14:48:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123413078620410266"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1997394550982356992",
+          "start": 0,
+          "username": "Felixcvc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123413078620410266",
+    "in_reply_to_user_id": "1997394550982356992",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123320814829514833",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Felixcvc 宝宝别这么想"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1572765868425383936",
+        "conversation_id": "2123320814829514833",
+        "created_at": "2026-11-19T13:48:23.000Z",
+        "display_text_range": [
+          10,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T14:48:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123413078620410266"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1997394550982356992",
+              "start": 0,
+              "username": "Felixcvc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123413078620410266",
+        "in_reply_to_user_id": "1997394550982356992",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123320814829514833",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Felixcvc 宝宝别这么想"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997394550982356992",
+        "conversation_id": "2123320814829514833",
+        "created_at": "2026-11-19T07:41:46.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T08:41:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123320814829514833"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123320814829514833",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 412,
+          "like_count": 27,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "嘻嘻其实我没人要，根本没人要我，我自己也不想要我"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-22T01:53:15.000Z",
+        "description": "心理委员，可扩列\n在自己的能力范围内，一点苦都不要吃，一点难听的话都不要听，不喜欢的人就删掉。\n人生的首要任务是规避苦痛，而非追求幸福，摒弃所有不必要的愧疚感，让自己的感受舒适，是最高准则。\n人不是老了才会死，而是随时都会死，所以在自能力范围内一定要好好爱自己，要把自己的感受放在第一位。\n宝宝@Liora4622",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 147,
+                "username": "Liora4622"
+              }
+            ]
+          }
+        },
+        "id": "1572765868425383936",
+        "is_identity_verified": false,
+        "location": "源石内化宇宙",
+        "most_recent_tweet_id": "2123413078620410266",
+        "name": "普瑞赛斯（心理委员/温柔知心姐姐版本）",
+        "pinned_tweet_id": "2111880161461178583",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1572765868425383936/1779551599",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056832108191252480/CzJJn-qa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1291,
+          "following_count": 1429,
+          "like_count": 1880,
+          "listed_count": 2,
+          "media_count": 137,
+          "tweet_count": 1800
+        },
+        "url": "",
+        "username": "ByakuyaHyou",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-06T19:55:53.000Z",
+        "description": "曾经是小蓝鸟也是小乌鸦 快来互fo\n欢迎私信门槛自愿看着给，当然是越多效果越好啦😘\n09 60 172 含糖顺男\n我想要抱抱...🥺在找对象\n同性恋，性取向正常\n禁止吸烟，肥猪滚",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/felixcvc1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/felixcvc1",
+                "start": 0,
+                "url": "https://t.co/AhNwCGoNLq"
+              }
+            ]
+          }
+        },
+        "id": "1997394550982356992",
+        "is_identity_verified": false,
+        "location": "北京",
+        "most_recent_tweet_id": "2123412773493436697",
+        "name": "小蓝鸟",
+        "pinned_tweet_id": "2122357064471343125",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1997394550982356992/1794913823",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107460105314983936/q3AjJWKM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 949,
+          "following_count": 1148,
+          "like_count": 10649,
+          "listed_count": 0,
+          "media_count": 154,
+          "tweet_count": 3249
+        },
+        "url": "https://t.co/AhNwCGoNLq",
+        "username": "Felixcvc",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

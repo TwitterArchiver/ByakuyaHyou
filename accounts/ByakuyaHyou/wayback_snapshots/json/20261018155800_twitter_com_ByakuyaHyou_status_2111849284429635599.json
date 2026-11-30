@@ -1,0 +1,477 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109766837814845440",
+        "3_2109766853975572481",
+        "3_2109766866872991744",
+        "3_2109766881435631616"
+      ],
+      "media_source_tweet_id": [
+        "2109766891749462261",
+        "2109766891749462261",
+        "2109766891749462261",
+        "2109766891749462261"
+      ]
+    },
+    "author_id": "1572765868425383936",
+    "conversation_id": "2111849284429635599",
+    "created_at": "2026-10-18T15:58:00.000Z",
+    "display_text_range": [
+      0,
+      59
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T16:58:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111849284429635599"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 26,
+          "start": 23,
+          "tag": "男娘"
+        },
+        {
+          "end": 30,
+          "start": 27,
+          "tag": "伪娘"
+        },
+        {
+          "end": 35,
+          "start": 31,
+          "tag": "男の娘"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1956033788682887171",
+          "start": 3,
+          "username": "Huaxiaoxxx"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/zbzbjUTtxT",
+          "end": 59,
+          "expanded_url": "https://x.com/Huaxiaoxxx/status/2109766891749462261/photo/1",
+          "media_key": "3_2109766837814845440",
+          "start": 36,
+          "url": "https://t.co/zbzbjUTtxT"
+        },
+        {
+          "display_url": "pic.x.com/zbzbjUTtxT",
+          "end": 59,
+          "expanded_url": "https://x.com/Huaxiaoxxx/status/2109766891749462261/photo/1",
+          "media_key": "3_2109766853975572481",
+          "start": 36,
+          "url": "https://t.co/zbzbjUTtxT"
+        },
+        {
+          "display_url": "pic.x.com/zbzbjUTtxT",
+          "end": 59,
+          "expanded_url": "https://x.com/Huaxiaoxxx/status/2109766891749462261/photo/1",
+          "media_key": "3_2109766866872991744",
+          "start": 36,
+          "url": "https://t.co/zbzbjUTtxT"
+        },
+        {
+          "display_url": "pic.x.com/zbzbjUTtxT",
+          "end": 59,
+          "expanded_url": "https://x.com/Huaxiaoxxx/status/2109766891749462261/photo/1",
+          "media_key": "3_2109766881435631616",
+          "start": 36,
+          "url": "https://t.co/zbzbjUTtxT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111849284429635599",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2109766837814845440"
+      },
+      {
+        "media_key": "3_2109766853975572481"
+      },
+      {
+        "media_key": "3_2109766866872991744"
+      },
+      {
+        "media_key": "3_2109766881435631616"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109766891749462261",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Huaxiaoxxx: 好女孩（？） #男娘 #伪娘 #男の娘 https://t.co/zbzbjUTtxT"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2109766837814845440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUdlws7aYAAqtkR.jpg",
+        "width": 4096
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2109766853975572481",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUdlxpIbgAEYBoF.jpg",
+        "width": 4096
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2109766866872991744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUdlyZLagAAeWzD.jpg",
+        "width": 3072
+      },
+      {
+        "height": 2730,
+        "media_key": "3_2109766881435631616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUdlzPbawAAuq97.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109766837814845440",
+            "3_2109766853975572481",
+            "3_2109766866872991744",
+            "3_2109766881435631616"
+          ],
+          "media_source_tweet_id": [
+            "2109766891749462261",
+            "2109766891749462261",
+            "2109766891749462261",
+            "2109766891749462261"
+          ]
+        },
+        "author_id": "1572765868425383936",
+        "conversation_id": "2111849284429635599",
+        "created_at": "2026-10-18T15:58:00.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T16:58:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111849284429635599"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 26,
+              "start": 23,
+              "tag": "男娘"
+            },
+            {
+              "end": 30,
+              "start": 27,
+              "tag": "伪娘"
+            },
+            {
+              "end": 35,
+              "start": 31,
+              "tag": "男の娘"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1956033788682887171",
+              "start": 3,
+              "username": "Huaxiaoxxx"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/zbzbjUTtxT",
+              "end": 59,
+              "expanded_url": "https://x.com/Huaxiaoxxx/status/2109766891749462261/photo/1",
+              "media_key": "3_2109766837814845440",
+              "start": 36,
+              "url": "https://t.co/zbzbjUTtxT"
+            },
+            {
+              "display_url": "pic.x.com/zbzbjUTtxT",
+              "end": 59,
+              "expanded_url": "https://x.com/Huaxiaoxxx/status/2109766891749462261/photo/1",
+              "media_key": "3_2109766853975572481",
+              "start": 36,
+              "url": "https://t.co/zbzbjUTtxT"
+            },
+            {
+              "display_url": "pic.x.com/zbzbjUTtxT",
+              "end": 59,
+              "expanded_url": "https://x.com/Huaxiaoxxx/status/2109766891749462261/photo/1",
+              "media_key": "3_2109766866872991744",
+              "start": 36,
+              "url": "https://t.co/zbzbjUTtxT"
+            },
+            {
+              "display_url": "pic.x.com/zbzbjUTtxT",
+              "end": 59,
+              "expanded_url": "https://x.com/Huaxiaoxxx/status/2109766891749462261/photo/1",
+              "media_key": "3_2109766881435631616",
+              "start": 36,
+              "url": "https://t.co/zbzbjUTtxT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111849284429635599",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2109766837814845440"
+          },
+          {
+            "media_key": "3_2109766853975572481"
+          },
+          {
+            "media_key": "3_2109766866872991744"
+          },
+          {
+            "media_key": "3_2109766881435631616"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109766891749462261",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Huaxiaoxxx: 好女孩（？） #男娘 #伪娘 #男の娘 https://t.co/zbzbjUTtxT"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109766837814845440",
+            "3_2109766853975572481",
+            "3_2109766866872991744",
+            "3_2109766881435631616"
+          ]
+        },
+        "author_id": "1956033788682887171",
+        "conversation_id": "2109766891749462261",
+        "created_at": "2026-10-12T22:03:19.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T23:03:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109766891749462261"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 10,
+              "start": 7,
+              "tag": "男娘"
+            },
+            {
+              "end": 14,
+              "start": 11,
+              "tag": "伪娘"
+            },
+            {
+              "end": 19,
+              "start": 15,
+              "tag": "男の娘"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/zbzbjUTtxT",
+              "end": 43,
+              "expanded_url": "https://x.com/Huaxiaoxxx/status/2109766891749462261/photo/1",
+              "media_key": "3_2109766837814845440",
+              "start": 20,
+              "url": "https://t.co/zbzbjUTtxT"
+            },
+            {
+              "display_url": "pic.x.com/zbzbjUTtxT",
+              "end": 43,
+              "expanded_url": "https://x.com/Huaxiaoxxx/status/2109766891749462261/photo/1",
+              "media_key": "3_2109766853975572481",
+              "start": 20,
+              "url": "https://t.co/zbzbjUTtxT"
+            },
+            {
+              "display_url": "pic.x.com/zbzbjUTtxT",
+              "end": 43,
+              "expanded_url": "https://x.com/Huaxiaoxxx/status/2109766891749462261/photo/1",
+              "media_key": "3_2109766866872991744",
+              "start": 20,
+              "url": "https://t.co/zbzbjUTtxT"
+            },
+            {
+              "display_url": "pic.x.com/zbzbjUTtxT",
+              "end": 43,
+              "expanded_url": "https://x.com/Huaxiaoxxx/status/2109766891749462261/photo/1",
+              "media_key": "3_2109766881435631616",
+              "start": 20,
+              "url": "https://t.co/zbzbjUTtxT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109766891749462261",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2109766837814845440"
+          },
+          {
+            "media_key": "3_2109766853975572481"
+          },
+          {
+            "media_key": "3_2109766866872991744"
+          },
+          {
+            "media_key": "3_2109766881435631616"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 627,
+          "like_count": 10,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "好女孩（？） #男娘 #伪娘 #男の娘 https://t.co/zbzbjUTtxT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-22T01:53:15.000Z",
+        "description": "心理委员，可扩列\n在自己的能力范围内，一点苦都不要吃，一点难听的话都不要听，不喜欢的人就删掉。\n人生的首要任务是规避苦痛，而非追求幸福，摒弃所有不必要的愧疚感，让自己的感受舒适，是最高准则。\n人不是老了才会死，而是随时都会死，所以在自能力范围内一定要好好爱自己，要把自己的感受放在第一位。\n宝宝@Liora4622",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 147,
+                "username": "Liora4622"
+              }
+            ]
+          }
+        },
+        "id": "1572765868425383936",
+        "is_identity_verified": false,
+        "location": "源石内化宇宙",
+        "most_recent_tweet_id": "2111849284429635599",
+        "name": "普瑞赛斯（心理委员/温柔知心姐姐版本）",
+        "pinned_tweet_id": "1992489815213011358",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1572765868425383936/1779551599",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056832108191252480/CzJJn-qa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1143,
+          "following_count": 1378,
+          "like_count": 1817,
+          "listed_count": 3,
+          "media_count": 128,
+          "tweet_count": 1743
+        },
+        "url": "",
+        "username": "ByakuyaHyou",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-14T16:43:08.000Z",
+        "description": "私信请先关注或点赞喵（不然我有可能看不见私信\n06年出生哥特风衣柜男娘                                                       无聊可以找主播聊天捏\n喜欢米津玄师和Aimer\n平时会玩ow和LOL\nzn扩列需要过门 门槛费看你心情💙💙💙💙💙",
+        "id": "1956033788682887171",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111831303553458483",
+        "name": "花咲咲咲咲",
+        "pinned_tweet_id": "2062455347143729362",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1956033788682887171/1755190158",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109768400260190208/0mYdV3Ba_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 307,
+          "following_count": 226,
+          "like_count": 85,
+          "listed_count": 0,
+          "media_count": 57,
+          "tweet_count": 154
+        },
+        "url": "",
+        "username": "Huaxiaoxxx",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1572765868425383936",
+    "conversation_id": "2112399991943934047",
+    "created_at": "2026-10-22T13:09:45.000Z",
+    "display_text_range": [
+      13,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T14:09:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113256495085138063"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1893246572856778752",
+          "start": 0,
+          "username": "muzhuwenwen"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113256495085138063",
+    "in_reply_to_user_id": "1893246572856778752",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112399991943934047",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@muzhuwenwen 臭婊子，肏死你"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 106556,
+        "height": 1920,
+        "media_key": "13_2112399848486100992",
+        "preview_image_url": "https://pbs.twimg.com/media/HVDAlspbUAAIbXb.jpg",
+        "public_metrics": {
+          "view_count": 137
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112399848486100992/vid/avc1/320x568/_19yfrQG-MspuFzH.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112399848486100992/vid/avc1/480x852/x58SIyjH9nlRbF9P.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112399848486100992/vid/avc1/720x1280/wG5vw3SqLadkixj-.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2112399848486100992/pl/tglyD39tJYdnjmsv.m3u8"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1572765868425383936",
+        "conversation_id": "2112399991943934047",
+        "created_at": "2026-10-22T13:09:45.000Z",
+        "display_text_range": [
+          13,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T14:09:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113256495085138063"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1893246572856778752",
+              "start": 0,
+              "username": "muzhuwenwen"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113256495085138063",
+        "in_reply_to_user_id": "1893246572856778752",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112399991943934047",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@muzhuwenwen 臭婊子，肏死你"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2112399848486100992"
+          ]
+        },
+        "author_id": "1893246572856778752",
+        "conversation_id": "2112399991943934047",
+        "created_at": "2026-10-20T04:26:19.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T05:26:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112399991943934047"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/RzntvA5Jxp",
+              "end": 43,
+              "expanded_url": "https://x.com/muzhuwenwen/status/2112399991943934047/video/1",
+              "media_key": "13_2112399848486100992",
+              "start": 20,
+              "url": "https://t.co/RzntvA5Jxp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112399991943934047",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2112399848486100992"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 597,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "这样口会舒服吗？母猪可以给大家免费使用 https://t.co/RzntvA5Jxp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-22T01:53:15.000Z",
+        "description": "心理委员，可扩列\n在自己的能力范围内，一点苦都不要吃，一点难听的话都不要听，不喜欢的人就删掉。\n人生的首要任务是规避苦痛，而非追求幸福，摒弃所有不必要的愧疚感，让自己的感受舒适，是最高准则。\n人不是老了才会死，而是随时都会死，所以在自能力范围内一定要好好爱自己，要把自己的感受放在第一位。\n宝宝@Liora4622",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 147,
+                "username": "Liora4622"
+              }
+            ]
+          }
+        },
+        "id": "1572765868425383936",
+        "is_identity_verified": false,
+        "location": "源石内化宇宙",
+        "most_recent_tweet_id": "2113256495085138063",
+        "name": "普瑞赛斯（心理委员/温柔知心姐姐版本）",
+        "pinned_tweet_id": "1992489815213011358",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1572765868425383936/1779551599",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056832108191252480/CzJJn-qa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1198,
+          "following_count": 1386,
+          "like_count": 1835,
+          "listed_count": 2,
+          "media_count": 129,
+          "tweet_count": 1760
+        },
+        "url": "",
+        "username": "ByakuyaHyou",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-22T10:29:02.000Z",
+        "description": "#母猪 #sissy #男娘母狗\n傻逼男娘母猪（男生",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 3,
+                "start": 0,
+                "tag": "母猪"
+              },
+              {
+                "end": 10,
+                "start": 4,
+                "tag": "sissy"
+              },
+              {
+                "end": 16,
+                "start": 11,
+                "tag": "男娘母狗"
+              }
+            ]
+          }
+        },
+        "id": "1893246572856778752",
+        "is_identity_verified": false,
+        "location": "猪圈",
+        "most_recent_tweet_id": "2113146986413310306",
+        "name": "母猪雯雯",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1893246572856778752/1740220473",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1893250067328372736/bCbjtbPw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 862,
+          "following_count": 171,
+          "like_count": 499,
+          "listed_count": 5,
+          "media_count": 191,
+          "tweet_count": 342
+        },
+        "url": "",
+        "username": "muzhuwenwen",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121572284263501825"
+      ]
+    },
+    "author_id": "1572765868425383936",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      }
+    ],
+    "conversation_id": "2121572297161019772",
+    "created_at": "2026-11-14T11:53:47.000Z",
+    "display_text_range": [
+      0,
+      116
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T12:53:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121572297161019772"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 76,
+          "start": 73,
+          "tag": "南京"
+        },
+        {
+          "end": 80,
+          "start": 77,
+          "tag": "浙江"
+        },
+        {
+          "end": 84,
+          "start": 81,
+          "tag": "男娘"
+        },
+        {
+          "end": 92,
+          "start": 85,
+          "tag": "可爱的男孩子"
+        },
+        {
+          "end": 96,
+          "start": 93,
+          "tag": "伪娘"
+        },
+        {
+          "end": 100,
+          "start": 97,
+          "tag": "女装"
+        },
+        {
+          "end": 109,
+          "start": 101,
+          "tag": "cosplay"
+        },
+        {
+          "end": 116,
+          "start": 110,
+          "tag": "男娘cos"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/O8s2FmNogW",
+          "end": 140,
+          "expanded_url": "https://x.com/ByakuyaHyou/status/2121572297161019772/photo/1",
+          "media_key": "3_2121572284263501825",
+          "start": 117,
+          "url": "https://t.co/O8s2FmNogW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121572297161019772",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2121572284263501825"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "有没有弱受零宝宝和我边做边喊我爱你，然后十指相握巅峰后舌吻再紧紧抱在一起，最后双双睡去，醒来发现对方也在一眨不眨的看着自己，说我会永远跟你在一起\n#南京 #浙江 #男娘 #可爱的男孩子 #伪娘 #女装 #cosplay #男娘cos https://t.co/O8s2FmNogW"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1232,
+        "media_key": "3_2121572284263501825",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXFWwIDXEAEFSzE.jpg",
+        "width": 1232
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121572284263501825"
+          ]
+        },
+        "author_id": "1572765868425383936",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2121572297161019772",
+        "created_at": "2026-11-14T11:53:47.000Z",
+        "display_text_range": [
+          0,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T12:53:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121572297161019772"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 76,
+              "start": 73,
+              "tag": "南京"
+            },
+            {
+              "end": 80,
+              "start": 77,
+              "tag": "浙江"
+            },
+            {
+              "end": 84,
+              "start": 81,
+              "tag": "男娘"
+            },
+            {
+              "end": 92,
+              "start": 85,
+              "tag": "可爱的男孩子"
+            },
+            {
+              "end": 96,
+              "start": 93,
+              "tag": "伪娘"
+            },
+            {
+              "end": 100,
+              "start": 97,
+              "tag": "女装"
+            },
+            {
+              "end": 109,
+              "start": 101,
+              "tag": "cosplay"
+            },
+            {
+              "end": 116,
+              "start": 110,
+              "tag": "男娘cos"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/O8s2FmNogW",
+              "end": 140,
+              "expanded_url": "https://x.com/ByakuyaHyou/status/2121572297161019772/photo/1",
+              "media_key": "3_2121572284263501825",
+              "start": 117,
+              "url": "https://t.co/O8s2FmNogW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121572297161019772",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121572284263501825"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "有没有弱受零宝宝和我边做边喊我爱你，然后十指相握巅峰后舌吻再紧紧抱在一起，最后双双睡去，醒来发现对方也在一眨不眨的看着自己，说我会永远跟你在一起\n#南京 #浙江 #男娘 #可爱的男孩子 #伪娘 #女装 #cosplay #男娘cos https://t.co/O8s2FmNogW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-22T01:53:15.000Z",
+        "description": "心理委员，可扩列\n在自己的能力范围内，一点苦都不要吃，一点难听的话都不要听，不喜欢的人就删掉。\n人生的首要任务是规避苦痛，而非追求幸福，摒弃所有不必要的愧疚感，让自己的感受舒适，是最高准则。\n人不是老了才会死，而是随时都会死，所以在自能力范围内一定要好好爱自己，要把自己的感受放在第一位。\n宝宝@Liora4622",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 147,
+                "username": "Liora4622"
+              }
+            ]
+          }
+        },
+        "id": "1572765868425383936",
+        "is_identity_verified": false,
+        "location": "源石内化宇宙",
+        "most_recent_tweet_id": "2121572297161019772",
+        "name": "普瑞赛斯（心理委员/温柔知心姐姐版本）",
+        "pinned_tweet_id": "2111880161461178583",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1572765868425383936/1779551599",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056832108191252480/CzJJn-qa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1251,
+          "following_count": 1422,
+          "like_count": 1869,
+          "listed_count": 2,
+          "media_count": 135,
+          "tweet_count": 1790
+        },
+        "url": "",
+        "username": "ByakuyaHyou",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

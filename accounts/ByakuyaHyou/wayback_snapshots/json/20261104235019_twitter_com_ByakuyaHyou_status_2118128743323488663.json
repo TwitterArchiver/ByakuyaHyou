@@ -1,0 +1,296 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1572765868425383936",
+    "conversation_id": "2117277082317369795",
+    "created_at": "2026-11-04T23:50:19.000Z",
+    "display_text_range": [
+      13,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T00:50:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118128743323488663"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2029907896755167232",
+          "start": 0,
+          "username": "Maude942965"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118128743323488663",
+    "in_reply_to_user_id": "2029907896755167232",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117277082317369795",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Maude942965 我喜欢你"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 8405,
+        "height": 1280,
+        "media_key": "13_2117277050415591424",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117277050415591424/img/YCaaLq54eQwY89Tq.jpg",
+        "public_metrics": {
+          "view_count": 213
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117277050415591424/vid/avc1/320x568/zqcJlT-3-C5OIXHF.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117277050415591424/vid/avc1/480x852/FYwgTXdFAfnV9D3T.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117277050415591424/vid/avc1/720x1280/_4SvwKhhijjIhpXo.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117277050415591424/pl/Nm8S16golMfSDAJX.m3u8"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2117277073719054336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWIUR94aUAAUqCo.jpg",
+        "width": 2304
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1572765868425383936",
+        "conversation_id": "2117277082317369795",
+        "created_at": "2026-11-04T23:50:19.000Z",
+        "display_text_range": [
+          13,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T00:50:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118128743323488663"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2029907896755167232",
+              "start": 0,
+              "username": "Maude942965"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118128743323488663",
+        "in_reply_to_user_id": "2029907896755167232",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117277082317369795",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Maude942965 我喜欢你"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117277050415591424",
+            "3_2117277073719054336"
+          ]
+        },
+        "author_id": "2029907896755167232",
+        "conversation_id": "2117277082317369795",
+        "created_at": "2026-11-02T15:26:08.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T16:26:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117277082317369795"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 17,
+              "start": 14,
+              "tag": "男娘"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/gsWTLEFqIm",
+              "end": 41,
+              "expanded_url": "https://x.com/Maude942965/status/2117277082317369795/video/1",
+              "media_key": "13_2117277050415591424",
+              "start": 18,
+              "url": "https://t.co/gsWTLEFqIm"
+            },
+            {
+              "display_url": "pic.x.com/gsWTLEFqIm",
+              "end": 41,
+              "expanded_url": "https://x.com/Maude942965/status/2117277082317369795/video/1",
+              "media_key": "3_2117277073719054336",
+              "start": 18,
+              "url": "https://t.co/gsWTLEFqIm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117277082317369795",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2117277050415591424"
+          },
+          {
+            "media_key": "3_2117277073719054336"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 380,
+          "like_count": 15,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "你喜欢小猫嘛～(*^ω^*)#男娘 https://t.co/gsWTLEFqIm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-22T01:53:15.000Z",
+        "description": "心理委员，可扩列\n在自己的能力范围内，一点苦都不要吃，一点难听的话都不要听，不喜欢的人就删掉。\n人生的首要任务是规避苦痛，而非追求幸福，摒弃所有不必要的愧疚感，让自己的感受舒适，是最高准则。\n人不是老了才会死，而是随时都会死，所以在自能力范围内一定要好好爱自己，要把自己的感受放在第一位。\n宝宝@Liora4622",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 147,
+                "username": "Liora4622"
+              }
+            ]
+          }
+        },
+        "id": "1572765868425383936",
+        "is_identity_verified": false,
+        "location": "源石内化宇宙",
+        "most_recent_tweet_id": "2118128743323488663",
+        "name": "普瑞赛斯（心理委员/温柔知心姐姐版本）",
+        "pinned_tweet_id": "2111880161461178583",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1572765868425383936/1779551599",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056832108191252480/CzJJn-qa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1253,
+          "following_count": 1400,
+          "like_count": 1868,
+          "listed_count": 2,
+          "media_count": 133,
+          "tweet_count": 1784
+        },
+        "url": "",
+        "username": "ByakuyaHyou",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-06T13:12:28.000Z",
+        "description": "求互fo喵，有意私，🉑🧵下，🚪18/298承包，接定制/原味，严格遵守X规则",
+        "id": "2029907896755167232",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117533013286551591",
+        "name": "花桐（互推）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2029907896755167232/1789623502",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2029909956162637825/tNogetjH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 323,
+          "following_count": 98,
+          "like_count": 86,
+          "listed_count": 1,
+          "media_count": 1,
+          "tweet_count": 22
+        },
+        "url": "",
+        "username": "Maude942965",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

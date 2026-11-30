@@ -1,0 +1,427 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1572765868425383936",
+    "conversation_id": "2121588509219647805",
+    "created_at": "2026-11-14T12:58:12.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T13:58:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121588509219647805"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1676977545512902656",
+          "start": 3,
+          "username": "guaiqiaochen"
+        },
+        {
+          "end": 116,
+          "id": "2003618227121995776",
+          "start": 109,
+          "username": "icshe_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "yanzhao.me",
+          "end": 139,
+          "expanded_url": "http://yanzhao.me",
+          "start": 125,
+          "status": 200,
+          "title": "Home | Yan Zhao",
+          "unwound_url": "http://yanzhao.me",
+          "url": "https://t.co/z"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121588509219647805",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 19
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120830806633668711",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @guaiqiaochen: 有新玩具了，跟那种只会震动的按摩棒不一样\n有个小珠珠按揉前列腺好舒服😋\n-----------------------------------------\n玩具来自IC社【珠先生】→@icshe_\n主包同款幽会🔗：https://t.co/z…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 135266,
+        "height": 1440,
+        "media_key": "13_2120830671241523200",
+        "preview_image_url": "https://pbs.twimg.com/media/HW60XxmbYAA4rmp.jpg",
+        "public_metrics": {
+          "view_count": 2700
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120830671241523200/vid/avc1/480x270/Z86fTP37OSFH-lNV.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120830671241523200/vid/avc1/640x360/zjhgR6W3L2fBlSRd.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120830671241523200/vid/avc1/1280x720/gi4OTq3-oIPPARdT.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2120830671241523200/pl/_gZPeoNMp9bBQi5P.m3u8"
+          }
+        ],
+        "width": 3200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1572765868425383936",
+        "conversation_id": "2121588509219647805",
+        "created_at": "2026-11-14T12:58:12.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T13:58:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121588509219647805"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1676977545512902656",
+              "start": 3,
+              "username": "guaiqiaochen"
+            },
+            {
+              "end": 116,
+              "id": "2003618227121995776",
+              "start": 109,
+              "username": "icshe_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "yanzhao.me",
+              "end": 139,
+              "expanded_url": "http://yanzhao.me",
+              "start": 125,
+              "status": 200,
+              "title": "Home | Yan Zhao",
+              "unwound_url": "http://yanzhao.me",
+              "url": "https://t.co/z"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121588509219647805",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 19
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120830806633668711",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @guaiqiaochen: 有新玩具了，跟那种只会震动的按摩棒不一样\n有个小珠珠按揉前列腺好舒服😋\n-----------------------------------------\n玩具来自IC社【珠先生】→@icshe_\n主包同款幽会🔗：https://t.co/z…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120830671241523200"
+          ]
+        },
+        "author_id": "1676977545512902656",
+        "conversation_id": "2120830806633668711",
+        "created_at": "2026-11-12T10:47:22.000Z",
+        "display_text_range": [
+          0,
+          167
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T11:47:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120830806633668711"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 134,
+              "start": 131,
+              "tag": "男娘"
+            },
+            {
+              "end": 138,
+              "start": 135,
+              "tag": "开发"
+            },
+            {
+              "end": 142,
+              "start": 139,
+              "tag": "前高"
+            },
+            {
+              "end": 147,
+              "start": 143,
+              "tag": "珠先生"
+            },
+            {
+              "end": 152,
+              "start": 148,
+              "tag": "IC社"
+            },
+            {
+              "end": 156,
+              "start": 153,
+              "tag": "4i"
+            },
+            {
+              "end": 160,
+              "start": 157,
+              "tag": "男喘"
+            },
+            {
+              "end": 167,
+              "start": 161,
+              "tag": "前列腺按摩"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 98,
+              "id": "2003618227121995776",
+              "start": 91,
+              "username": "icshe_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "s.tb.cn/c.0DsDSM",
+              "end": 130,
+              "expanded_url": "https://s.tb.cn/c.0DsDSM",
+              "start": 107,
+              "status": 200,
+              "unwound_url": "https://s.tb.cn/c.0DsDSM",
+              "url": "https://t.co/zC8oVM5IoM"
+            },
+            {
+              "display_url": "pic.x.com/37LFTPXG0n",
+              "end": 191,
+              "expanded_url": "https://x.com/guaiqiaochen/status/2120830806633668711/video/1",
+              "media_key": "13_2120830671241523200",
+              "start": 168,
+              "url": "https://t.co/37LFTPXG0n"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120830806633668711",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2120830671241523200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15,
+          "impression_count": 6287,
+          "like_count": 73,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 19
+        },
+        "reply_settings": "everyone",
+        "text": "有新玩具了，跟那种只会震动的按摩棒不一样\n有个小珠珠按揉前列腺好舒服😋\n-----------------------------------------\n玩具来自IC社【珠先生】→@icshe_\n主包同款幽会🔗：https://t.co/zC8oVM5IoM\n#男娘 #开发 #前高 #珠先生 #IC社 #4i #男喘 #前列腺按摩 https://t.co/37LFTPXG0n"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-22T01:53:15.000Z",
+        "description": "心理委员，可扩列\n在自己的能力范围内，一点苦都不要吃，一点难听的话都不要听，不喜欢的人就删掉。\n人生的首要任务是规避苦痛，而非追求幸福，摒弃所有不必要的愧疚感，让自己的感受舒适，是最高准则。\n人不是老了才会死，而是随时都会死，所以在自能力范围内一定要好好爱自己，要把自己的感受放在第一位。\n宝宝@Liora4622",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 147,
+                "username": "Liora4622"
+              }
+            ]
+          }
+        },
+        "id": "1572765868425383936",
+        "is_identity_verified": false,
+        "location": "源石内化宇宙",
+        "most_recent_tweet_id": "2121588509219647805",
+        "name": "普瑞赛斯（心理委员/温柔知心姐姐版本）",
+        "pinned_tweet_id": "2111880161461178583",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1572765868425383936/1779551599",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056832108191252480/CzJJn-qa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1253,
+          "following_count": 1423,
+          "like_count": 1871,
+          "listed_count": 2,
+          "media_count": 135,
+          "tweet_count": 1793
+        },
+        "url": "",
+        "username": "ByakuyaHyou",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-06T15:33:07.000Z",
+        "description": "感谢关注喵\n不可爱不含糖cdm｜170cm/65kg｜4i｜infp｜\n同好和小男娘欢迎找我互粉互推\n目前在浙江漂流，喜欢自我开发，爱穿点女装\n什么都很感兴趣，接寄拍，测评，以及定制视频\n原味等等各种都可以",
+        "id": "1676977545512902656",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121587644157313463",
+        "name": "可爱的西瓜",
+        "pinned_tweet_id": "2120830806633668711",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1676977545512902656/1783940806",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1689811556148871168/xAUOtlgG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3657,
+          "following_count": 133,
+          "like_count": 209,
+          "listed_count": 8,
+          "media_count": 88,
+          "tweet_count": 493
+        },
+        "url": "",
+        "username": "guaiqiaochen",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-24T00:06:31.000Z",
+        "description": "IC社满足你的一切幻想👅 🍑宝官方：【illusionclub幻想社团旗舰店】领取尤惠👉🏻：https://t.co/1ulxK6jIzj 二店：【纵意成人用品旗舰店】 领取尤惠👉🏻：https://t.co/mLPKxkrktT 电报群https://t.co/MJeLNPtyGM购买或合作私",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "s.tb.cn/c.0xeBoW",
+                "end": 69,
+                "expanded_url": "https://s.tb.cn/c.0xeBoW",
+                "start": 46,
+                "url": "https://t.co/1ulxK6jIzj"
+              },
+              {
+                "display_url": "s.tb.cn/c.0DoQHD",
+                "end": 115,
+                "expanded_url": "https://s.tb.cn/c.0DoQHD",
+                "start": 92,
+                "url": "https://t.co/mLPKxkrktT"
+              },
+              {
+                "display_url": "t.me/icshehxmgy1",
+                "end": 142,
+                "expanded_url": "https://t.me/icshehxmgy1",
+                "start": 119,
+                "url": "https://t.co/MJeLNPtyGM"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/icshehxmgy1",
+                "end": 23,
+                "expanded_url": "https://t.me/icshehxmgy1",
+                "start": 0,
+                "url": "https://t.co/MJeLNPtyGM"
+              }
+            ]
+          }
+        },
+        "id": "2003618227121995776",
+        "is_identity_verified": false,
+        "location": "欢迎进IC社玫瑰园电报群交流分享",
+        "most_recent_tweet_id": "2119715612255805881",
+        "name": "IllusionClub幻想玫瑰园",
+        "pinned_tweet_id": "2114919758986653804",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2003618227121995776/1783406065",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2055173603000541184/p7l0gWV5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32244,
+          "following_count": 3,
+          "like_count": 58,
+          "listed_count": 45,
+          "media_count": 2,
+          "tweet_count": 557
+        },
+        "url": "https://t.co/MJeLNPtyGM",
+        "username": "icshe_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,376 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1572765868425383936",
+    "conversation_id": "2113105368012476567",
+    "created_at": "2026-10-23T00:29:47.000Z",
+    "display_text_range": [
+      11,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T01:29:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113427629717991597"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1317108575165063168",
+          "start": 0,
+          "username": "zouzhewqy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113427629717991597",
+    "in_reply_to_user_id": "1317108575165063168",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113105368012476567",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zouzhewqy 美"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1415,
+        "media_key": "3_2113105043121754112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVNB10xb0AArAkK.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1265,
+        "media_key": "3_2113105337578553344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVNCG9taAAA8IrC.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2400,
+        "media_key": "3_2113105347162591232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVNCHhaa0AANIUL.jpg",
+        "width": 1600
+      },
+      {
+        "height": 1375,
+        "media_key": "3_2113105358906605568",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVNCINKaQAAB-xc.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1572765868425383936",
+        "conversation_id": "2113105368012476567",
+        "created_at": "2026-10-23T00:29:47.000Z",
+        "display_text_range": [
+          11,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T01:29:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113427629717991597"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1317108575165063168",
+              "start": 0,
+              "username": "zouzhewqy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113427629717991597",
+        "in_reply_to_user_id": "1317108575165063168",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113105368012476567",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zouzhewqy 美"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113105043121754112",
+            "3_2113105337578553344",
+            "3_2113105347162591232",
+            "3_2113105358906605568"
+          ]
+        },
+        "author_id": "1317108575165063168",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2113105368012476567",
+        "created_at": "2026-10-22T03:09:13.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T04:09:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113105368012476567"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 48,
+              "start": 40,
+              "tag": "cosplay"
+            },
+            {
+              "end": 53,
+              "start": 49,
+              "tag": "二次元"
+            },
+            {
+              "end": 57,
+              "start": 54,
+              "tag": "月姬"
+            },
+            {
+              "end": 61,
+              "start": 58,
+              "tag": "男娘"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/o1ybUaG2Jj",
+              "end": 85,
+              "expanded_url": "https://x.com/zouzhewqy/status/2113105368012476567/photo/1",
+              "media_key": "3_2113105043121754112",
+              "start": 62,
+              "url": "https://t.co/o1ybUaG2Jj"
+            },
+            {
+              "display_url": "pic.x.com/o1ybUaG2Jj",
+              "end": 85,
+              "expanded_url": "https://x.com/zouzhewqy/status/2113105368012476567/photo/1",
+              "media_key": "3_2113105337578553344",
+              "start": 62,
+              "url": "https://t.co/o1ybUaG2Jj"
+            },
+            {
+              "display_url": "pic.x.com/o1ybUaG2Jj",
+              "end": 85,
+              "expanded_url": "https://x.com/zouzhewqy/status/2113105368012476567/photo/1",
+              "media_key": "3_2113105347162591232",
+              "start": 62,
+              "url": "https://t.co/o1ybUaG2Jj"
+            },
+            {
+              "display_url": "pic.x.com/o1ybUaG2Jj",
+              "end": 85,
+              "expanded_url": "https://x.com/zouzhewqy/status/2113105368012476567/photo/1",
+              "media_key": "3_2113105358906605568",
+              "start": 62,
+              "url": "https://t.co/o1ybUaG2Jj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113105368012476567",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113105043121754112"
+          },
+          {
+            "media_key": "3_2113105337578553344"
+          },
+          {
+            "media_key": "3_2113105347162591232"
+          },
+          {
+            "media_key": "3_2113105358906605568"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 761,
+          "like_count": 28,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "“我爱你，所以不吸你的血”\n一个杯子型娚孩其实也心有所念，笑我痴痴多情就吸干你\n#cosplay #二次元 #月姬 #男娘 https://t.co/o1ybUaG2Jj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-22T01:53:15.000Z",
+        "description": "心理委员，可扩列\n在自己的能力范围内，一点苦都不要吃，一点难听的话都不要听，不喜欢的人就删掉。\n人生的首要任务是规避苦痛，而非追求幸福，摒弃所有不必要的愧疚感，让自己的感受舒适，是最高准则。\n人不是老了才会死，而是随时都会死，所以在自能力范围内一定要好好爱自己，要把自己的感受放在第一位。\n宝宝@Liora4622",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 147,
+                "username": "Liora4622"
+              }
+            ]
+          }
+        },
+        "id": "1572765868425383936",
+        "is_identity_verified": false,
+        "location": "源石内化宇宙",
+        "most_recent_tweet_id": "2113427629717991597",
+        "name": "普瑞赛斯（心理委员/温柔知心姐姐版本）",
+        "pinned_tweet_id": "2111880161461178583",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1572765868425383936/1779551599",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056832108191252480/CzJJn-qa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1205,
+          "following_count": 1389,
+          "like_count": 1846,
+          "listed_count": 2,
+          "media_count": 130,
+          "tweet_count": 1766
+        },
+        "url": "",
+        "username": "ByakuyaHyou",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-10-16T14:22:19.000Z",
+        "description": "大海放光，珊瑚轻唱。——我如今，依然爱着你。",
+        "id": "1317108575165063168",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113105368012476567",
+        "name": "朱红之月",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1317108575165063168/1749558367",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1955457163067097088/V1UsIUVo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 579,
+          "following_count": 296,
+          "like_count": 830,
+          "listed_count": 1,
+          "media_count": 17,
+          "tweet_count": 154
+        },
+        "url": "",
+        "username": "zouzhewqy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

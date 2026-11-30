@@ -1,0 +1,307 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1572765868425383936",
+    "conversation_id": "2123089548502794380",
+    "created_at": "2026-11-24T01:42:35.000Z",
+    "display_text_range": [
+      15,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T02:42:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125042363085013366"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1534208549391282176",
+          "start": 0,
+          "username": "sunyi80201637"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125042363085013366",
+    "in_reply_to_user_id": "1534208549391282176",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123089548502794380",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sunyi80201637 可爱香草（）"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 27818,
+        "height": 1280,
+        "media_key": "13_2123089511194492931",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123089511194492931/img/dIsLW1Lp7455iPZ2.jpg",
+        "public_metrics": {
+          "view_count": 194
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123089511194492931/vid/avc1/320x568/py_IZwA3RS2E3bfo.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123089511194492931/vid/avc1/480x852/Q61TV2b9RUzsicxc.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123089511194492931/vid/avc1/720x1280/O8NXwV8knU_eojVL.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2123089511194492931/pl/v6XPo-EjEUf7XMus.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1572765868425383936",
+        "conversation_id": "2123089548502794380",
+        "created_at": "2026-11-24T01:42:35.000Z",
+        "display_text_range": [
+          15,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T02:42:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125042363085013366"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1534208549391282176",
+              "start": 0,
+              "username": "sunyi80201637"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125042363085013366",
+        "in_reply_to_user_id": "1534208549391282176",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123089548502794380",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sunyi80201637 可爱香草（）"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123089511194492931"
+          ]
+        },
+        "author_id": "1534208549391282176",
+        "conversation_id": "2123089548502794380",
+        "created_at": "2026-11-18T16:22:48.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T17:22:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123089548502794380"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 10,
+              "start": 5,
+              "tag": "明日方舟"
+            },
+            {
+              "end": 17,
+              "start": 12,
+              "tag": "拉普兰德"
+            },
+            {
+              "end": 23,
+              "start": 19,
+              "tag": "男の娘"
+            },
+            {
+              "end": 28,
+              "start": 25,
+              "tag": "伪娘"
+            },
+            {
+              "end": 33,
+              "start": 30,
+              "tag": "射精"
+            },
+            {
+              "end": 38,
+              "start": 35,
+              "tag": "肛塞"
+            },
+            {
+              "end": 48,
+              "start": 40,
+              "tag": "cosplay"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/EYkv9mXxLG",
+              "end": 72,
+              "expanded_url": "https://x.com/sunyi80201637/status/2123089548502794380/video/1",
+              "media_key": "13_2123089511194492931",
+              "start": 49,
+              "url": "https://t.co/EYkv9mXxLG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123089548502794380",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2123089511194492931"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 522,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "夹不住了\n#明日方舟  #拉普兰德  #男の娘  #伪娘  #射精  #肛塞  #cosplay https://t.co/EYkv9mXxLG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-22T01:53:15.000Z",
+        "description": "心理委员，可扩列\n在自己的能力范围内，一点苦都不要吃，一点难听的话都不要听，不喜欢的人就删掉。\n人生的首要任务是规避苦痛，而非追求幸福，摒弃所有不必要的愧疚感，让自己的感受舒适，是最高准则。\n人不是老了才会死，而是随时都会死，所以在自能力范围内一定要好好爱自己，要把自己的感受放在第一位。\n宝宝@Liora4622",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 147,
+                "username": "Liora4622"
+              }
+            ]
+          }
+        },
+        "id": "1572765868425383936",
+        "is_identity_verified": false,
+        "location": "源石内化宇宙",
+        "most_recent_tweet_id": "2125042363085013366",
+        "name": "普瑞赛斯（心理委员/温柔知心姐姐版本）",
+        "pinned_tweet_id": "2111880161461178583",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1572765868425383936/1779551599",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056832108191252480/CzJJn-qa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1315,
+          "following_count": 1440,
+          "like_count": 1903,
+          "listed_count": 2,
+          "media_count": 138,
+          "tweet_count": 1812
+        },
+        "url": "",
+        "username": "ByakuyaHyou",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-07T16:20:10.000Z",
+        "description": "",
+        "id": "1534208549391282176",
+        "is_identity_verified": false,
+        "location": "California, USA",
+        "most_recent_tweet_id": "2124053247912800582",
+        "name": "孙翊",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1534208549391282176/1788029449",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093773060700782592/VxPsY143_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12,
+          "following_count": 9,
+          "like_count": 2,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 9
+        },
+        "url": "",
+        "username": "sunyi80201637",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

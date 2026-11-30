@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1572765868425383936",
+    "conversation_id": "2124751335446941796",
+    "created_at": "2026-11-23T18:03:19.000Z",
+    "display_text_range": [
+      7,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T19:03:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124926785590800748"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "2107518054951534592",
+          "start": 0,
+          "username": "dlbmk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124926785590800748",
+    "in_reply_to_user_id": "2107518054951534592",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124751335446941796",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dlbmk 我喜欢你来抱抱"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3520,
+        "media_key": "3_2124751321689653248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXyiEdVagAA-hHu.jpg",
+        "width": 3456
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1572765868425383936",
+        "conversation_id": "2124751335446941796",
+        "created_at": "2026-11-23T18:03:19.000Z",
+        "display_text_range": [
+          7,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T19:03:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124926785590800748"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "2107518054951534592",
+              "start": 0,
+              "username": "dlbmk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124926785590800748",
+        "in_reply_to_user_id": "2107518054951534592",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124751335446941796",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dlbmk 我喜欢你来抱抱"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124751321689653248"
+          ]
+        },
+        "author_id": "2107518054951534592",
+        "conversation_id": "2124751335446941796",
+        "created_at": "2026-11-23T06:26:08.000Z",
+        "display_text_range": [
+          0,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T07:26:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124751335446941796"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/yJijWjBayw",
+              "end": 121,
+              "expanded_url": "https://x.com/dlbmk/status/2124751335446941796/photo/1",
+              "media_key": "3_2124751321689653248",
+              "start": 98,
+              "url": "https://t.co/yJijWjBayw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124751335446941796",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124751321689653248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 504,
+          "like_count": 51,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "我性压抑了。有没有约抱的，就是抱着什么都不干，就那种两个人就窝在被子里抱着然后亲亲脸，鼻息弱弱的湿暖的贴在下垂的睫毛边，静静的，然后我对着你说我好爱你你说你也是，我做梦都想要这样，好想哭，我好累 https://t.co/yJijWjBayw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-22T01:53:15.000Z",
+        "description": "心理委员，可扩列\n在自己的能力范围内，一点苦都不要吃，一点难听的话都不要听，不喜欢的人就删掉。\n人生的首要任务是规避苦痛，而非追求幸福，摒弃所有不必要的愧疚感，让自己的感受舒适，是最高准则。\n人不是老了才会死，而是随时都会死，所以在自能力范围内一定要好好爱自己，要把自己的感受放在第一位。\n宝宝@Liora4622",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 147,
+                "username": "Liora4622"
+              }
+            ]
+          }
+        },
+        "id": "1572765868425383936",
+        "is_identity_verified": false,
+        "location": "源石内化宇宙",
+        "most_recent_tweet_id": "2124926785590800748",
+        "name": "普瑞赛斯（心理委员/温柔知心姐姐版本）",
+        "pinned_tweet_id": "2111880161461178583",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1572765868425383936/1779551599",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056832108191252480/CzJJn-qa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1315,
+          "following_count": 1437,
+          "like_count": 1898,
+          "listed_count": 2,
+          "media_count": 138,
+          "tweet_count": 1809
+        },
+        "url": "",
+        "username": "ByakuyaHyou",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-06T17:07:50.000Z",
+        "description": "171/52 Cosplay和弹吉他只是爱好，前卫，重型音乐爱好者，扩列可私信，男的，我喜欢男生",
+        "id": "2107518054951534592",
+        "is_identity_verified": false,
+        "location": "太阳系之外",
+        "most_recent_tweet_id": "2124880907756789932",
+        "name": "100满分笨蛋",
+        "pinned_tweet_id": "2120387604244017422",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2107518054951534592/1794814996",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116033592275120128/qq4g7IdS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 405,
+          "following_count": 655,
+          "like_count": 1725,
+          "listed_count": 3,
+          "media_count": 33,
+          "tweet_count": 487
+        },
+        "url": "",
+        "username": "dlbmk",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125047565603229696"
+      ]
+    },
+    "author_id": "1572765868425383936",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2124526953399042492",
+    "created_at": "2026-11-24T02:03:18.000Z",
+    "display_text_range": [
+      9,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T03:03:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125047575443013957"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2081511701376339968",
+          "start": 0,
+          "username": "AEkzaUWU"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/oIYOmHpBfB",
+          "end": 33,
+          "expanded_url": "https://x.com/ByakuyaHyou/status/2125047575443013957/photo/1",
+          "media_key": "3_2125047565603229696",
+          "start": 10,
+          "url": "https://t.co/oIYOmHpBfB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125047575443013957",
+    "in_reply_to_user_id": "2081511701376339968",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2125047565603229696"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125047367535665313",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AEkzaUWU https://t.co/oIYOmHpBfB"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1196,
+        "media_key": "3_2125047565603229696",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX2vgH6W0AAcNZo.jpg",
+        "width": 1280
+      },
+      {
+        "height": 1438,
+        "media_key": "3_2125047354642362368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX2vT2BXcAAAIAB.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125047565603229696"
+          ]
+        },
+        "author_id": "1572765868425383936",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2124526953399042492",
+        "created_at": "2026-11-24T02:03:18.000Z",
+        "display_text_range": [
+          9,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T03:03:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125047575443013957"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2081511701376339968",
+              "start": 0,
+              "username": "AEkzaUWU"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/oIYOmHpBfB",
+              "end": 33,
+              "expanded_url": "https://x.com/ByakuyaHyou/status/2125047575443013957/photo/1",
+              "media_key": "3_2125047565603229696",
+              "start": 10,
+              "url": "https://t.co/oIYOmHpBfB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125047575443013957",
+        "in_reply_to_user_id": "2081511701376339968",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2125047565603229696"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125047367535665313",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AEkzaUWU https://t.co/oIYOmHpBfB"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125047354642362368"
+          ]
+        },
+        "author_id": "2081511701376339968",
+        "conversation_id": "2124526953399042492",
+        "created_at": "2026-11-24T02:02:28.000Z",
+        "display_text_range": [
+          12,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T03:02:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125047367535665313"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1572765868425383936",
+              "start": 0,
+              "username": "ByakuyaHyou"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/FtSZLGjFPC",
+              "end": 36,
+              "expanded_url": "https://x.com/AEkzaUWU/status/2125047367535665313/photo/1",
+              "media_key": "3_2125047354642362368",
+              "start": 13,
+              "url": "https://t.co/FtSZLGjFPC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125047367535665313",
+        "in_reply_to_user_id": "1572765868425383936",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2125047354642362368"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125046366422376465",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ByakuyaHyou https://t.co/FtSZLGjFPC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-22T01:53:15.000Z",
+        "description": "心理委员，可扩列\n在自己的能力范围内，一点苦都不要吃，一点难听的话都不要听，不喜欢的人就删掉。\n人生的首要任务是规避苦痛，而非追求幸福，摒弃所有不必要的愧疚感，让自己的感受舒适，是最高准则。\n人不是老了才会死，而是随时都会死，所以在自能力范围内一定要好好爱自己，要把自己的感受放在第一位。\n宝宝@Liora4622",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 147,
+                "username": "Liora4622"
+              }
+            ]
+          }
+        },
+        "id": "1572765868425383936",
+        "is_identity_verified": false,
+        "location": "源石内化宇宙",
+        "most_recent_tweet_id": "2125047575443013957",
+        "name": "普瑞赛斯（心理委员/温柔知心姐姐版本）",
+        "pinned_tweet_id": "2111880161461178583",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1572765868425383936/1779551599",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056832108191252480/CzJJn-qa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1316,
+          "following_count": 1443,
+          "like_count": 1906,
+          "listed_count": 2,
+          "media_count": 139,
+          "tweet_count": 1818
+        },
+        "url": "",
+        "username": "ByakuyaHyou",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-26T22:50:18.000Z",
+        "description": "上班社畜，摆烂了，偶尔发点🔥18➕的，还有画，大概（）\n某些野狗要是喜欢乱咬就别怪我狠狠攻击回去😋\n男的，单纯觉得当赛博烧鸡有意思……\n如果喜欢涩图的话非常感谢\n叫我烙馍就行，私聊和扩列都行owq",
+        "id": "2081511701376339968",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125047367535665313",
+        "name": "神必uwu烧饼",
+        "pinned_tweet_id": "2124526953399042492",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2081511701376339968/1792905152",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115044458618077184/Y2Itl7ap_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 409,
+          "following_count": 205,
+          "like_count": 2314,
+          "listed_count": 1,
+          "media_count": 73,
+          "tweet_count": 351
+        },
+        "url": "",
+        "username": "AEkzaUWU",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

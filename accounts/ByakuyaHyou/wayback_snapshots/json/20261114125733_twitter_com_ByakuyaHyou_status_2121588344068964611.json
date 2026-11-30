@@ -1,0 +1,370 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121572555077406720",
+        "3_2121572571632287744"
+      ],
+      "media_source_tweet_id": [
+        "2121572586895356225",
+        "2121572586895356225"
+      ]
+    },
+    "author_id": "1572765868425383936",
+    "conversation_id": "2121588344068964611",
+    "created_at": "2026-11-14T12:57:33.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T13:57:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121588344068964611"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 22,
+          "start": 19,
+          "tag": "男娘"
+        },
+        {
+          "end": 26,
+          "start": 23,
+          "tag": "伪娘"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2033536408980434944",
+          "start": 3,
+          "username": "praeky_47"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/NfNVaUGGGo",
+          "end": 50,
+          "expanded_url": "https://x.com/praeky_47/status/2121572586895356225/photo/1",
+          "media_key": "3_2121572555077406720",
+          "start": 27,
+          "url": "https://t.co/NfNVaUGGGo"
+        },
+        {
+          "display_url": "pic.x.com/NfNVaUGGGo",
+          "end": 50,
+          "expanded_url": "https://x.com/praeky_47/status/2121572586895356225/photo/2",
+          "media_key": "3_2121572571632287744",
+          "start": 27,
+          "url": "https://t.co/NfNVaUGGGo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121588344068964611",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2121572555077406720"
+      },
+      {
+        "media_key": "3_2121572571632287744"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121572586895356225",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @praeky_47: 啵啵啵 #男娘 #伪娘 https://t.co/NfNVaUGGGo"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3264,
+        "media_key": "3_2121572555077406720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXFW_46bUAAwxCJ.jpg",
+        "width": 2448
+      },
+      {
+        "height": 3264,
+        "media_key": "3_2121572571632287744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXFXA2lawAAwaTP.jpg",
+        "width": 2448
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121572555077406720",
+            "3_2121572571632287744"
+          ],
+          "media_source_tweet_id": [
+            "2121572586895356225",
+            "2121572586895356225"
+          ]
+        },
+        "author_id": "1572765868425383936",
+        "conversation_id": "2121588344068964611",
+        "created_at": "2026-11-14T12:57:33.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T13:57:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121588344068964611"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 22,
+              "start": 19,
+              "tag": "男娘"
+            },
+            {
+              "end": 26,
+              "start": 23,
+              "tag": "伪娘"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2033536408980434944",
+              "start": 3,
+              "username": "praeky_47"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/NfNVaUGGGo",
+              "end": 50,
+              "expanded_url": "https://x.com/praeky_47/status/2121572586895356225/photo/1",
+              "media_key": "3_2121572555077406720",
+              "start": 27,
+              "url": "https://t.co/NfNVaUGGGo"
+            },
+            {
+              "display_url": "pic.x.com/NfNVaUGGGo",
+              "end": 50,
+              "expanded_url": "https://x.com/praeky_47/status/2121572586895356225/photo/2",
+              "media_key": "3_2121572571632287744",
+              "start": 27,
+              "url": "https://t.co/NfNVaUGGGo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121588344068964611",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121572555077406720"
+          },
+          {
+            "media_key": "3_2121572571632287744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121572586895356225",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @praeky_47: 啵啵啵 #男娘 #伪娘 https://t.co/NfNVaUGGGo"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121572555077406720",
+            "3_2121572571632287744"
+          ]
+        },
+        "author_id": "2033536408980434944",
+        "conversation_id": "2121572586895356225",
+        "created_at": "2026-11-14T11:54:56.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T12:54:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121572586895356225"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 7,
+              "start": 4,
+              "tag": "男娘"
+            },
+            {
+              "end": 11,
+              "start": 8,
+              "tag": "伪娘"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/NfNVaUGGGo",
+              "end": 35,
+              "expanded_url": "https://x.com/praeky_47/status/2121572586895356225/photo/1",
+              "media_key": "3_2121572555077406720",
+              "start": 12,
+              "url": "https://t.co/NfNVaUGGGo"
+            },
+            {
+              "display_url": "pic.x.com/NfNVaUGGGo",
+              "end": 35,
+              "expanded_url": "https://x.com/praeky_47/status/2121572586895356225/photo/2",
+              "media_key": "3_2121572571632287744",
+              "start": 12,
+              "url": "https://t.co/NfNVaUGGGo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121572586895356225",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121572555077406720"
+          },
+          {
+            "media_key": "3_2121572571632287744"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 321,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "啵啵啵 #男娘 #伪娘 https://t.co/NfNVaUGGGo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-22T01:53:15.000Z",
+        "description": "心理委员，可扩列\n在自己的能力范围内，一点苦都不要吃，一点难听的话都不要听，不喜欢的人就删掉。\n人生的首要任务是规避苦痛，而非追求幸福，摒弃所有不必要的愧疚感，让自己的感受舒适，是最高准则。\n人不是老了才会死，而是随时都会死，所以在自能力范围内一定要好好爱自己，要把自己的感受放在第一位。\n宝宝@Liora4622",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 147,
+                "username": "Liora4622"
+              }
+            ]
+          }
+        },
+        "id": "1572765868425383936",
+        "is_identity_verified": false,
+        "location": "源石内化宇宙",
+        "most_recent_tweet_id": "2121588344068964611",
+        "name": "普瑞赛斯（心理委员/温柔知心姐姐版本）",
+        "pinned_tweet_id": "2111880161461178583",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1572765868425383936/1779551599",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056832108191252480/CzJJn-qa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1253,
+          "following_count": 1423,
+          "like_count": 1871,
+          "listed_count": 2,
+          "media_count": 135,
+          "tweet_count": 1792
+        },
+        "url": "",
+        "username": "ByakuyaHyou",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-16T13:30:58.000Z",
+        "description": "布吉岛",
+        "id": "2033536408980434944",
+        "is_identity_verified": false,
+        "location": "浙江台州",
+        "most_recent_tweet_id": "2121583372657131932",
+        "name": "灵决语praeky",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033536408980434944/1773668199",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033537938475425792/pu-TQ8m7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 77,
+          "following_count": 51,
+          "like_count": 238,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 39
+        },
+        "url": "",
+        "username": "praeky_47",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

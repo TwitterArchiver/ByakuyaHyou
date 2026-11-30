@@ -1,0 +1,261 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1572765868425383936",
+    "conversation_id": "2124078544804614451",
+    "created_at": "2026-11-23T18:02:08.000Z",
+    "display_text_range": [
+      11,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T19:02:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124926488059449518"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2033536408980434944",
+          "start": 0,
+          "username": "praeky_47"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124926488059449518",
+    "in_reply_to_user_id": "2033536408980434944",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124280890234982462",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@praeky_47 撅了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 336,
+        "media_key": "3_2124280882081263616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXr2NRObcAA8CqA.jpg",
+        "width": 360
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1572765868425383936",
+        "conversation_id": "2124078544804614451",
+        "created_at": "2026-11-23T18:02:08.000Z",
+        "display_text_range": [
+          11,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T19:02:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124926488059449518"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2033536408980434944",
+              "start": 0,
+              "username": "praeky_47"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124926488059449518",
+        "in_reply_to_user_id": "2033536408980434944",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124280890234982462",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@praeky_47 撅了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124280882081263616"
+          ]
+        },
+        "author_id": "2033536408980434944",
+        "conversation_id": "2124078544804614451",
+        "created_at": "2026-11-21T23:16:46.000Z",
+        "display_text_range": [
+          13,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T00:16:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124280890234982462"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1572765868425383936",
+              "start": 0,
+              "username": "ByakuyaHyou"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/jMOl0cdvMZ",
+              "end": 39,
+              "expanded_url": "https://x.com/praeky_47/status/2124280890234982462/photo/1",
+              "media_key": "3_2124280882081263616",
+              "start": 16,
+              "url": "https://t.co/jMOl0cdvMZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124280890234982462",
+        "in_reply_to_user_id": "1572765868425383936",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2124280882081263616"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 19,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124133728163184982",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ByakuyaHyou 呢！ https://t.co/jMOl0cdvMZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-22T01:53:15.000Z",
+        "description": "心理委员，可扩列\n在自己的能力范围内，一点苦都不要吃，一点难听的话都不要听，不喜欢的人就删掉。\n人生的首要任务是规避苦痛，而非追求幸福，摒弃所有不必要的愧疚感，让自己的感受舒适，是最高准则。\n人不是老了才会死，而是随时都会死，所以在自能力范围内一定要好好爱自己，要把自己的感受放在第一位。\n宝宝@Liora4622",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 147,
+                "username": "Liora4622"
+              }
+            ]
+          }
+        },
+        "id": "1572765868425383936",
+        "is_identity_verified": false,
+        "location": "源石内化宇宙",
+        "most_recent_tweet_id": "2124926488059449518",
+        "name": "普瑞赛斯（心理委员/温柔知心姐姐版本）",
+        "pinned_tweet_id": "2111880161461178583",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1572765868425383936/1779551599",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056832108191252480/CzJJn-qa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1315,
+          "following_count": 1436,
+          "like_count": 1897,
+          "listed_count": 2,
+          "media_count": 138,
+          "tweet_count": 1808
+        },
+        "url": "",
+        "username": "ByakuyaHyou",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-16T13:30:58.000Z",
+        "description": "布吉岛",
+        "id": "2033536408980434944",
+        "is_identity_verified": false,
+        "location": "浙江台州",
+        "most_recent_tweet_id": "2124840242679341314",
+        "name": "灵决语praeky",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033536408980434944/1773668199",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033537938475425792/pu-TQ8m7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 104,
+          "following_count": 65,
+          "like_count": 266,
+          "listed_count": 0,
+          "media_count": 39,
+          "tweet_count": 76
+        },
+        "url": "",
+        "username": "praeky_47",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

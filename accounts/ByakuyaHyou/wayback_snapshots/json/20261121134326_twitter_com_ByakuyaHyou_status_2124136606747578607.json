@@ -1,0 +1,254 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1572765868425383936",
+    "conversation_id": "2123806436912410943",
+    "created_at": "2026-11-21T13:43:26.000Z",
+    "display_text_range": [
+      15,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T14:43:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124136606747578607"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2053123936771342337",
+          "start": 0,
+          "username": "OmphalosAstra"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124136606747578607",
+    "in_reply_to_user_id": "2053123936771342337",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123825899766456755",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@OmphalosAstra 肏死"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3120,
+        "media_key": "3_2123825878786547712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXlYYl3aoAAlX2F.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1572765868425383936",
+        "conversation_id": "2123806436912410943",
+        "created_at": "2026-11-21T13:43:26.000Z",
+        "display_text_range": [
+          15,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T14:43:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124136606747578607"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2053123936771342337",
+              "start": 0,
+              "username": "OmphalosAstra"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124136606747578607",
+        "in_reply_to_user_id": "2053123936771342337",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123825899766456755",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@OmphalosAstra 肏死"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123825878786547712"
+          ]
+        },
+        "author_id": "2053123936771342337",
+        "conversation_id": "2123806436912410943",
+        "created_at": "2026-11-20T17:08:47.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T18:08:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123825899766456755"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qggr6Vhq8U",
+              "end": 28,
+              "expanded_url": "https://x.com/OmphalosAstra/status/2123825899766456755/photo/1",
+              "media_key": "3_2123825878786547712",
+              "start": 5,
+              "url": "https://t.co/qggr6Vhq8U"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123825899766456755",
+        "in_reply_to_user_id": "2053123936771342337",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123825878786547712"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 603,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123806436912410943",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "来啊😈🥵 https://t.co/qggr6Vhq8U"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-22T01:53:15.000Z",
+        "description": "心理委员，可扩列\n在自己的能力范围内，一点苦都不要吃，一点难听的话都不要听，不喜欢的人就删掉。\n人生的首要任务是规避苦痛，而非追求幸福，摒弃所有不必要的愧疚感，让自己的感受舒适，是最高准则。\n人不是老了才会死，而是随时都会死，所以在自能力范围内一定要好好爱自己，要把自己的感受放在第一位。\n宝宝@Liora4622",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 147,
+                "username": "Liora4622"
+              }
+            ]
+          }
+        },
+        "id": "1572765868425383936",
+        "is_identity_verified": false,
+        "location": "源石内化宇宙",
+        "most_recent_tweet_id": "2124136606747578607",
+        "name": "普瑞赛斯（心理委员/温柔知心姐姐版本）",
+        "pinned_tweet_id": "2111880161461178583",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1572765868425383936/1779551599",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056832108191252480/CzJJn-qa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1312,
+          "following_count": 1430,
+          "like_count": 1890,
+          "listed_count": 2,
+          "media_count": 138,
+          "tweet_count": 1804
+        },
+        "url": "",
+        "username": "ByakuyaHyou",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-09T14:44:38.000Z",
+        "description": "男か女か、わかる？🤔🫧\n​日常をたくさん更新するね 📸✨\n気に入ったら、フォローしてね 🖤",
+        "id": "2053123936771342337",
+        "is_identity_verified": false,
+        "location": "失落の星・オムパロス 🌌",
+        "most_recent_tweet_id": "2123825899766456755",
+        "name": "​まぼろし 🫧",
+        "pinned_tweet_id": "2114747453388079304",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2053123936771342337/1792945751",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079788470919462912/8YyDGba0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 564,
+          "following_count": 7,
+          "like_count": 69,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 22
+        },
+        "url": "",
+        "username": "OmphalosAstra",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

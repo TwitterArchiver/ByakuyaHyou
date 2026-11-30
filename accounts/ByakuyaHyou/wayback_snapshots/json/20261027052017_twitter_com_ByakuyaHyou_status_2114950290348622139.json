@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1572765868425383936",
+    "conversation_id": "2114898907335725245",
+    "created_at": "2026-10-27T05:20:17.000Z",
+    "display_text_range": [
+      14,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T06:20:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114950290348622139"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1752763472306438144",
+          "start": 0,
+          "username": "GasaiYuno3nd"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114950290348622139",
+    "in_reply_to_user_id": "1752763472306438144",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114898907335725245",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@GasaiYuno3nd 来，让妈妈抱抱你"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1280,
+        "media_key": "3_2114898879401664512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVmhU1qboAA0HXX.jpg",
+        "width": 720
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2114898890847838209",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVmhVgTaYAEdh8P.jpg",
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1572765868425383936",
+        "conversation_id": "2114898907335725245",
+        "created_at": "2026-10-27T05:20:17.000Z",
+        "display_text_range": [
+          14,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T06:20:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114950290348622139"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1752763472306438144",
+              "start": 0,
+              "username": "GasaiYuno3nd"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114950290348622139",
+        "in_reply_to_user_id": "1752763472306438144",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114898907335725245",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@GasaiYuno3nd 来，让妈妈抱抱你"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114898879401664512",
+            "3_2114898890847838209"
+          ]
+        },
+        "author_id": "1752763472306438144",
+        "conversation_id": "2114898907335725245",
+        "created_at": "2026-10-27T01:56:07.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T02:56:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114898907335725245"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 107,
+              "start": 104,
+              "tag": "男娘"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/q9DcxMJ7NC",
+              "end": 131,
+              "expanded_url": "https://x.com/GasaiYuno3nd/status/2114898907335725245/photo/1",
+              "media_key": "3_2114898879401664512",
+              "start": 108,
+              "url": "https://t.co/q9DcxMJ7NC"
+            },
+            {
+              "display_url": "pic.x.com/q9DcxMJ7NC",
+              "end": 131,
+              "expanded_url": "https://x.com/GasaiYuno3nd/status/2114898907335725245/photo/1",
+              "media_key": "3_2114898890847838209",
+              "start": 108,
+              "url": "https://t.co/q9DcxMJ7NC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114898907335725245",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114898879401664512"
+          },
+          {
+            "media_key": "3_2114898890847838209"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 944,
+          "like_count": 35,
+          "quote_count": 0,
+          "reply_count": 12,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "我性压抑了。\n\n有没有约抱的，就是抱着什么都不干，就那种两个人就窝在被子里抱着然后亲亲脸，鼻息弱弱的湿暖的贴在下垂的睫毛边，静静的\n然后我对着你说我好爱你\n你说你也是\n\n我做梦都想要这样\n\n好想哭，我好累\n\n#男娘 https://t.co/q9DcxMJ7NC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-22T01:53:15.000Z",
+        "description": "心理委员，可扩列\n在自己的能力范围内，一点苦都不要吃，一点难听的话都不要听，不喜欢的人就删掉。\n人生的首要任务是规避苦痛，而非追求幸福，摒弃所有不必要的愧疚感，让自己的感受舒适，是最高准则。\n人不是老了才会死，而是随时都会死，所以在自能力范围内一定要好好爱自己，要把自己的感受放在第一位。\n宝宝@Liora4622",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 147,
+                "username": "Liora4622"
+              }
+            ]
+          }
+        },
+        "id": "1572765868425383936",
+        "is_identity_verified": false,
+        "location": "源石内化宇宙",
+        "most_recent_tweet_id": "2114950290348622139",
+        "name": "普瑞赛斯（心理委员/温柔知心姐姐版本）",
+        "pinned_tweet_id": "2111880161461178583",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1572765868425383936/1779551599",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056832108191252480/CzJJn-qa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1242,
+          "following_count": 1399,
+          "like_count": 1857,
+          "listed_count": 2,
+          "media_count": 131,
+          "tweet_count": 1769
+        },
+        "url": "",
+        "username": "ByakuyaHyou",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-31T18:39:34.000Z",
+        "description": "男生 164/46 \n同好扩列请随意",
+        "id": "1752763472306438144",
+        "is_identity_verified": false,
+        "location": "银河上",
+        "most_recent_tweet_id": "2114941448747634718",
+        "name": "Yuno",
+        "pinned_tweet_id": "2086295002108604637",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1752763472306438144/1789065542",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2022465310784393218/cwizbAFS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1285,
+          "following_count": 1208,
+          "like_count": 4209,
+          "listed_count": 1,
+          "media_count": 52,
+          "tweet_count": 2249
+        },
+        "url": "",
+        "username": "GasaiYuno3nd",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

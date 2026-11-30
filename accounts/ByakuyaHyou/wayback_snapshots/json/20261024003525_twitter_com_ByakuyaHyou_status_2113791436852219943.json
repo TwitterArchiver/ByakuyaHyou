@@ -1,0 +1,493 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1572765868425383936",
+    "conversation_id": "2113311596000973260",
+    "created_at": "2026-10-24T00:35:25.000Z",
+    "display_text_range": [
+      14,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T01:35:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113791436852219943"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2111458137702359040",
+          "start": 0,
+          "username": "zhanghaivzjp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113791436852219943",
+    "in_reply_to_user_id": "2111458137702359040",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113311596000973260",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zhanghaivzjp 扩列～"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 15185,
+        "height": 1088,
+        "media_key": "13_2113310724944723968",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2113310724944723968/img/YTpd31JZs8vLeMbt.jpg",
+        "public_metrics": {
+          "view_count": 1748
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113310724944723968/vid/avc1/320x482/8LxaGKRrCBgcXZim.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113310724944723968/vid/avc1/480x724/ng0HbM1EB4k_ZMGA.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113310724944723968/vid/avc1/720x1088/azB2Fr13seY4UlPj.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2113310724944723968/pl/T_2iqNuM9yEfddjf.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "height": 2436,
+        "media_key": "3_2113310782956150785",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVP89dYaoAEikTp.jpg",
+        "width": 1600
+      },
+      {
+        "height": 2404,
+        "media_key": "3_2113310805710229505",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVP8-yJaUAExwyI.jpg",
+        "width": 1600
+      },
+      {
+        "height": 2416,
+        "media_key": "3_2113311586601570304",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVP9sPMakAAugmN.jpg",
+        "width": 1600
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1572765868425383936",
+        "conversation_id": "2113311596000973260",
+        "created_at": "2026-10-24T00:35:25.000Z",
+        "display_text_range": [
+          14,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T01:35:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113791436852219943"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2111458137702359040",
+              "start": 0,
+              "username": "zhanghaivzjp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113791436852219943",
+        "in_reply_to_user_id": "2111458137702359040",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113311596000973260",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zhanghaivzjp 扩列～"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2113310724944723968",
+            "3_2113310782956150785",
+            "3_2113310805710229505",
+            "3_2113311586601570304"
+          ]
+        },
+        "author_id": "2111458137702359040",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "description": "BanG Dream!",
+              "id": "1004022548147798016",
+              "name": "BanG Dream!"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "BanG Dream!",
+              "id": "1004022548147798016",
+              "name": "BanG Dream!"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          }
+        ],
+        "conversation_id": "2113311596000973260",
+        "created_at": "2026-10-22T16:48:42.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T17:48:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113311596000973260"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 39,
+              "start": 36,
+              "tag": "男娘"
+            },
+            {
+              "end": 45,
+              "start": 40,
+              "tag": "千早爱音"
+            },
+            {
+              "end": 54,
+              "start": 46,
+              "tag": "cosplay"
+            },
+            {
+              "end": 60,
+              "start": 55,
+              "tag": "南京男娘"
+            },
+            {
+              "end": 67,
+              "start": 61,
+              "tag": "男娘cos"
+            },
+            {
+              "end": 78,
+              "start": 68,
+              "tag": "BanGDream"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/DWiT4F3HHG",
+              "end": 102,
+              "expanded_url": "https://x.com/zhanghaivzjp/status/2113311596000973260/video/1",
+              "media_key": "13_2113310724944723968",
+              "start": 79,
+              "url": "https://t.co/DWiT4F3HHG"
+            },
+            {
+              "display_url": "pic.x.com/DWiT4F3HHG",
+              "end": 102,
+              "expanded_url": "https://x.com/zhanghaivzjp/status/2113311596000973260/video/1",
+              "media_key": "3_2113310782956150785",
+              "start": 79,
+              "url": "https://t.co/DWiT4F3HHG"
+            },
+            {
+              "display_url": "pic.x.com/DWiT4F3HHG",
+              "end": 102,
+              "expanded_url": "https://x.com/zhanghaivzjp/status/2113311596000973260/video/1",
+              "media_key": "3_2113310805710229505",
+              "start": 79,
+              "url": "https://t.co/DWiT4F3HHG"
+            },
+            {
+              "display_url": "pic.x.com/DWiT4F3HHG",
+              "end": 102,
+              "expanded_url": "https://x.com/zhanghaivzjp/status/2113311596000973260/video/1",
+              "media_key": "3_2113311586601570304",
+              "start": 79,
+              "url": "https://t.co/DWiT4F3HHG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113311596000973260",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2113310724944723968"
+          },
+          {
+            "media_key": "3_2113310782956150785"
+          },
+          {
+            "media_key": "3_2113310805710229505"
+          },
+          {
+            "media_key": "3_2113311586601570304"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 4517,
+          "like_count": 134,
+          "quote_count": 0,
+          "reply_count": 14,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "千早爱音喵\n不知道说什么，反正就更新\n在南京淮安的男娘朋友可以来找我玩\n#男娘 #千早爱音 #cosplay #南京男娘 #男娘cos #BanGDream https://t.co/DWiT4F3HHG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-22T01:53:15.000Z",
+        "description": "心理委员，可扩列\n在自己的能力范围内，一点苦都不要吃，一点难听的话都不要听，不喜欢的人就删掉。\n人生的首要任务是规避苦痛，而非追求幸福，摒弃所有不必要的愧疚感，让自己的感受舒适，是最高准则。\n人不是老了才会死，而是随时都会死，所以在自能力范围内一定要好好爱自己，要把自己的感受放在第一位。\n宝宝@Liora4622",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 147,
+                "username": "Liora4622"
+              }
+            ]
+          }
+        },
+        "id": "1572765868425383936",
+        "is_identity_verified": false,
+        "location": "源石内化宇宙",
+        "most_recent_tweet_id": "2113791436852219943",
+        "name": "普瑞赛斯（心理委员/温柔知心姐姐版本）",
+        "pinned_tweet_id": "2111880161461178583",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1572765868425383936/1779551599",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056832108191252480/CzJJn-qa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1227,
+          "following_count": 1396,
+          "like_count": 1854,
+          "listed_count": 2,
+          "media_count": 130,
+          "tweet_count": 1771
+        },
+        "url": "",
+        "username": "ByakuyaHyou",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-17T14:04:36.000Z",
+        "description": "05男娘，常驻南京淮安，同好可聊扩列，直男勿扰谢谢，主玩cos，可0可1",
+        "id": "2111458137702359040",
+        "is_identity_verified": false,
+        "location": "南京",
+        "most_recent_tweet_id": "2113790663623917976",
+        "name": "一直anno",
+        "pinned_tweet_id": "2113311596000973260",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2111458137702359040/1792633695",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113084986991562752/cYd5k-Pk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 127,
+          "following_count": 130,
+          "like_count": 4,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 24
+        },
+        "url": "",
+        "username": "zhanghaivzjp",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

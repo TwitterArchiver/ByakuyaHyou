@@ -1,0 +1,416 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122139964892942336",
+        "3_2122139981938589696",
+        "3_2122140004025761793"
+      ],
+      "media_source_tweet_id": [
+        "2122140017078444425",
+        "2122140017078444425",
+        "2122140017078444425"
+      ]
+    },
+    "author_id": "1572765868425383936",
+    "conversation_id": "2122210612214165673",
+    "created_at": "2026-11-16T06:10:13.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T07:10:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122210612214165673"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 21,
+          "start": 18,
+          "tag": "男娘"
+        },
+        {
+          "end": 25,
+          "start": 22,
+          "tag": "伪娘"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2033536408980434944",
+          "start": 3,
+          "username": "praeky_47"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/8n0iWArS2t",
+          "end": 49,
+          "expanded_url": "https://x.com/praeky_47/status/2122140017078444425/photo/1",
+          "media_key": "3_2122139964892942336",
+          "start": 26,
+          "url": "https://t.co/8n0iWArS2t"
+        },
+        {
+          "display_url": "pic.x.com/8n0iWArS2t",
+          "end": 49,
+          "expanded_url": "https://x.com/praeky_47/status/2122140017078444425/photo/2",
+          "media_key": "3_2122139981938589696",
+          "start": 26,
+          "url": "https://t.co/8n0iWArS2t"
+        },
+        {
+          "display_url": "pic.x.com/8n0iWArS2t",
+          "end": 49,
+          "expanded_url": "https://x.com/praeky_47/status/2122140017078444425/photo/3",
+          "media_key": "3_2122140004025761793",
+          "start": 26,
+          "url": "https://t.co/8n0iWArS2t"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122210612214165673",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2122139964892942336"
+      },
+      {
+        "media_key": "3_2122139981938589696"
+      },
+      {
+        "media_key": "3_2122140004025761793"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122140017078444425",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @praeky_47: 哭哭 #男娘 #伪娘 https://t.co/8n0iWArS2t"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2448,
+        "media_key": "3_2122139964892942336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXNbDfMakAAntAW.jpg",
+        "width": 3264
+      },
+      {
+        "height": 3264,
+        "media_key": "3_2122139981938589696",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXNbEesagAAJ7JV.jpg",
+        "width": 2448
+      },
+      {
+        "height": 2448,
+        "media_key": "3_2122140004025761793",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXNbFw-aAAExHTg.jpg",
+        "width": 3264
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122139964892942336",
+            "3_2122139981938589696",
+            "3_2122140004025761793"
+          ],
+          "media_source_tweet_id": [
+            "2122140017078444425",
+            "2122140017078444425",
+            "2122140017078444425"
+          ]
+        },
+        "author_id": "1572765868425383936",
+        "conversation_id": "2122210612214165673",
+        "created_at": "2026-11-16T06:10:13.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T07:10:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122210612214165673"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 21,
+              "start": 18,
+              "tag": "男娘"
+            },
+            {
+              "end": 25,
+              "start": 22,
+              "tag": "伪娘"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2033536408980434944",
+              "start": 3,
+              "username": "praeky_47"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8n0iWArS2t",
+              "end": 49,
+              "expanded_url": "https://x.com/praeky_47/status/2122140017078444425/photo/1",
+              "media_key": "3_2122139964892942336",
+              "start": 26,
+              "url": "https://t.co/8n0iWArS2t"
+            },
+            {
+              "display_url": "pic.x.com/8n0iWArS2t",
+              "end": 49,
+              "expanded_url": "https://x.com/praeky_47/status/2122140017078444425/photo/2",
+              "media_key": "3_2122139981938589696",
+              "start": 26,
+              "url": "https://t.co/8n0iWArS2t"
+            },
+            {
+              "display_url": "pic.x.com/8n0iWArS2t",
+              "end": 49,
+              "expanded_url": "https://x.com/praeky_47/status/2122140017078444425/photo/3",
+              "media_key": "3_2122140004025761793",
+              "start": 26,
+              "url": "https://t.co/8n0iWArS2t"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122210612214165673",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2122139964892942336"
+          },
+          {
+            "media_key": "3_2122139981938589696"
+          },
+          {
+            "media_key": "3_2122140004025761793"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122140017078444425",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @praeky_47: 哭哭 #男娘 #伪娘 https://t.co/8n0iWArS2t"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122139964892942336",
+            "3_2122139981938589696",
+            "3_2122140004025761793"
+          ]
+        },
+        "author_id": "2033536408980434944",
+        "conversation_id": "2122140017078444425",
+        "created_at": "2026-11-16T01:29:42.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T02:29:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122140017078444425"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 6,
+              "start": 3,
+              "tag": "男娘"
+            },
+            {
+              "end": 10,
+              "start": 7,
+              "tag": "伪娘"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8n0iWArS2t",
+              "end": 34,
+              "expanded_url": "https://x.com/praeky_47/status/2122140017078444425/photo/1",
+              "media_key": "3_2122139964892942336",
+              "start": 11,
+              "url": "https://t.co/8n0iWArS2t"
+            },
+            {
+              "display_url": "pic.x.com/8n0iWArS2t",
+              "end": 34,
+              "expanded_url": "https://x.com/praeky_47/status/2122140017078444425/photo/2",
+              "media_key": "3_2122139981938589696",
+              "start": 11,
+              "url": "https://t.co/8n0iWArS2t"
+            },
+            {
+              "display_url": "pic.x.com/8n0iWArS2t",
+              "end": 34,
+              "expanded_url": "https://x.com/praeky_47/status/2122140017078444425/photo/3",
+              "media_key": "3_2122140004025761793",
+              "start": 11,
+              "url": "https://t.co/8n0iWArS2t"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122140017078444425",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2122139964892942336"
+          },
+          {
+            "media_key": "3_2122139981938589696"
+          },
+          {
+            "media_key": "3_2122140004025761793"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 656,
+          "like_count": 17,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "哭哭 #男娘 #伪娘 https://t.co/8n0iWArS2t"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-22T01:53:15.000Z",
+        "description": "心理委员，可扩列\n在自己的能力范围内，一点苦都不要吃，一点难听的话都不要听，不喜欢的人就删掉。\n人生的首要任务是规避苦痛，而非追求幸福，摒弃所有不必要的愧疚感，让自己的感受舒适，是最高准则。\n人不是老了才会死，而是随时都会死，所以在自能力范围内一定要好好爱自己，要把自己的感受放在第一位。\n宝宝@Liora4622",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 147,
+                "username": "Liora4622"
+              }
+            ]
+          }
+        },
+        "id": "1572765868425383936",
+        "is_identity_verified": false,
+        "location": "源石内化宇宙",
+        "most_recent_tweet_id": "2122210612214165673",
+        "name": "普瑞赛斯（心理委员/温柔知心姐姐版本）",
+        "pinned_tweet_id": "2111880161461178583",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1572765868425383936/1779551599",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056832108191252480/CzJJn-qa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1254,
+          "following_count": 1423,
+          "like_count": 1873,
+          "listed_count": 2,
+          "media_count": 135,
+          "tweet_count": 1794
+        },
+        "url": "",
+        "username": "ByakuyaHyou",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-16T13:30:58.000Z",
+        "description": "布吉岛",
+        "id": "2033536408980434944",
+        "is_identity_verified": false,
+        "location": "浙江台州",
+        "most_recent_tweet_id": "2122161928588099774",
+        "name": "灵决语praeky",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2033536408980434944/1773668199",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033537938475425792/pu-TQ8m7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 89,
+          "following_count": 52,
+          "like_count": 250,
+          "listed_count": 0,
+          "media_count": 25,
+          "tweet_count": 46
+        },
+        "url": "",
+        "username": "praeky_47",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

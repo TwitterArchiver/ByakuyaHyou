@@ -1,0 +1,495 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2123673038550081536"
+      ],
+      "media_source_tweet_id": [
+        "2123673179008974914"
+      ]
+    },
+    "author_id": "1572765868425383936",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      }
+    ],
+    "conversation_id": "2124926244458569998",
+    "created_at": "2026-11-23T18:01:10.000Z",
+    "display_text_range": [
+      0,
+      72
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T19:01:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124926244458569998"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 35,
+          "start": 32,
+          "tag": "男娘"
+        },
+        {
+          "end": 39,
+          "start": 36,
+          "tag": "伪娘"
+        },
+        {
+          "end": 48,
+          "start": 40,
+          "tag": "cosplay"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2022604806817492992",
+          "start": 3,
+          "username": "ytu119073"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/2QuHyL753H",
+          "end": 72,
+          "expanded_url": "https://x.com/ytu119073/status/2123673179008974914/video/1",
+          "media_key": "13_2123673038550081536",
+          "start": 49,
+          "url": "https://t.co/2QuHyL753H"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124926244458569998",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2123673038550081536"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 89
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123673179008974914",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ytu119073: 小乔第一次的初吻就给JJ大人了~\n#男娘 #伪娘 #cosplay https://t.co/2QuHyL753H"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 73885,
+        "height": 720,
+        "media_key": "13_2123673038550081536",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123673038550081536/img/mjlVn9QJtTXha0Ff.jpg",
+        "public_metrics": {
+          "view_count": 10850
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123673038550081536/vid/avc1/480x270/4pi65sURbEx9Q7t-.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123673038550081536/vid/avc1/640x360/Fci8xC51agJTp9q1.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123673038550081536/vid/avc1/1280x720/YFS2TyUJEswJtnmb.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2123673038550081536/pl/_lzCIoIMMK26f3wH.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123673038550081536"
+          ],
+          "media_source_tweet_id": [
+            "2123673179008974914"
+          ]
+        },
+        "author_id": "1572765868425383936",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2124926244458569998",
+        "created_at": "2026-11-23T18:01:10.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T19:01:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124926244458569998"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 35,
+              "start": 32,
+              "tag": "男娘"
+            },
+            {
+              "end": 39,
+              "start": 36,
+              "tag": "伪娘"
+            },
+            {
+              "end": 48,
+              "start": 40,
+              "tag": "cosplay"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2022604806817492992",
+              "start": 3,
+              "username": "ytu119073"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2QuHyL753H",
+              "end": 72,
+              "expanded_url": "https://x.com/ytu119073/status/2123673179008974914/video/1",
+              "media_key": "13_2123673038550081536",
+              "start": 49,
+              "url": "https://t.co/2QuHyL753H"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124926244458569998",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2123673038550081536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 89
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123673179008974914",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ytu119073: 小乔第一次的初吻就给JJ大人了~\n#男娘 #伪娘 #cosplay https://t.co/2QuHyL753H"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123673038550081536"
+          ]
+        },
+        "author_id": "2022604806817492992",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2123673179008974914",
+        "created_at": "2026-11-20T07:01:56.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T08:01:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123673179008974914"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 20,
+              "start": 17,
+              "tag": "男娘"
+            },
+            {
+              "end": 24,
+              "start": 21,
+              "tag": "伪娘"
+            },
+            {
+              "end": 33,
+              "start": 25,
+              "tag": "cosplay"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2QuHyL753H",
+              "end": 57,
+              "expanded_url": "https://x.com/ytu119073/status/2123673179008974914/video/1",
+              "media_key": "13_2123673038550081536",
+              "start": 34,
+              "url": "https://t.co/2QuHyL753H"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123673179008974914",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2123673038550081536"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 148,
+          "impression_count": 31338,
+          "like_count": 500,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 89
+        },
+        "reply_settings": "everyone",
+        "text": "小乔第一次的初吻就给JJ大人了~\n#男娘 #伪娘 #cosplay https://t.co/2QuHyL753H"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-09-22T01:53:15.000Z",
+        "description": "心理委员，可扩列\n在自己的能力范围内，一点苦都不要吃，一点难听的话都不要听，不喜欢的人就删掉。\n人生的首要任务是规避苦痛，而非追求幸福，摒弃所有不必要的愧疚感，让自己的感受舒适，是最高准则。\n人不是老了才会死，而是随时都会死，所以在自能力范围内一定要好好爱自己，要把自己的感受放在第一位。\n宝宝@Liora4622",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 157,
+                "start": 147,
+                "username": "Liora4622"
+              }
+            ]
+          }
+        },
+        "id": "1572765868425383936",
+        "is_identity_verified": false,
+        "location": "源石内化宇宙",
+        "most_recent_tweet_id": "2124926244458569998",
+        "name": "普瑞赛斯（心理委员/温柔知心姐姐版本）",
+        "pinned_tweet_id": "2111880161461178583",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1572765868425383936/1779551599",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2056832108191252480/CzJJn-qa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1315,
+          "following_count": 1435,
+          "like_count": 1897,
+          "listed_count": 2,
+          "media_count": 138,
+          "tweet_count": 1807
+        },
+        "url": "",
+        "username": "ByakuyaHyou",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-14T09:32:33.000Z",
+        "description": "|遵守X规则Comply with X rules 🔞| NSFW 18+ |这里芋圆，05年男娘，175/60，喜欢玩cos，接 委托，全国都可以去，门槛50，QQ3320458342，电报https://t.co/NVzUI8TQ9X\n防炸@AA5r5I",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 129,
+                "start": 122,
+                "username": "AA5r5I"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/boost?c=356817…",
+                "end": 119,
+                "expanded_url": "https://t.me/boost?c=3568174917",
+                "start": 96,
+                "url": "https://t.co/NVzUI8TQ9X"
+              }
+            ]
+          }
+        },
+        "id": "2022604806817492992",
+        "is_identity_verified": false,
+        "location": "地球",
+        "most_recent_tweet_id": "2124812182613537094",
+        "name": "芋圆（互推）",
+        "pinned_tweet_id": "2123673179008974914",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2022604806817492992/1790890916",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2022605132521967616/fe4ccczF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8353,
+          "following_count": 404,
+          "like_count": 486,
+          "listed_count": 34,
+          "media_count": 37,
+          "tweet_count": 513
+        },
+        "url": "",
+        "username": "ytu119073",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
